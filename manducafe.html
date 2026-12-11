@@ -1,263 +1,407 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mandu Café</title>
+    <meta name="description" content="Mandu Café — café com presença.">
+
+    <title>Mandu Café | Café com presença</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="Estilizacao/manducafe.css">
+    <script src="Script/manducafe.js" defer></script>
 </head>
 
-<body>
+<body class="loading">
 
+    <!-- CARREGAMENTO -->
+    <div class="loading-screen" id="loadingScreen">
+
+        <div class="loading-top">
+            <span>MANDU CAFÉ</span>
+            <span>EST. 2026</span>
+        </div>
+
+        <div class="loading-center">
+
+            <div class="coffee-symbol">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="coffee-bean">
+                    <span></span>
+                </div>
+
+                <div class="bean-dot dot-one"></div>
+                <div class="bean-dot dot-two"></div>
+                <div class="bean-dot dot-three"></div>
+            </div>
+
+            <div class="loading-brand">
+                <h1>mandu<span>.</span></h1>
+                <p>CAFÉ COM PRESENÇA</p>
+            </div>
+
+        </div>
+
+        <div class="loading-bottom">
+            <div class="loading-status">
+                <span>PREPARANDO SUA EXPERIÊNCIA</span>
+                <span id="loadingPercent">00%</span>
+            </div>
+
+            <div class="loading-track">
+                <div class="loading-progress" id="loadingProgress"></div>
+            </div>
+
+            <div class="loading-footer">
+                <span>BONS MOMENTOS COMEÇAM AQUI.</span>
+                <span>01 / 01</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- CABEÇALHO -->
     <header class="topbar">
-        <a href="#inicio" class="logo">M.</a>
 
-        <nav class="menu">
+        <a href="#inicio" class="logo">
+            <img src="imagens/logo-mandu.webp" alt="Mandu Café">
+        </a>
+
+        <nav class="menu" id="menu">
             <a href="#inicio">Início</a>
-            <a href="#sobre">Sobre</a>
+            <a href="#sobre">Nossa essência</a>
             <a href="#cardapio">Cardápio</a>
-            <a href="#experiencia">Experiência</a>
+            <a href="#manifesto">Manifesto</a>
             <a href="#contato">Contato</a>
         </nav>
 
         <a href="#cardapio" class="botao-menu">
-            Nosso cardápio ↗
+            Explorar cardápio <span>↗</span>
         </a>
+
+        <button class="menu-mobile" id="menuMobile"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="menu">
+            <span></span>
+            <span></span>
+        </button>
+
     </header>
 
     <main>
 
+        <!-- INÍCIO -->
         <section class="inicio" id="inicio">
 
-            <div class="inicio-info">
-                <span>CAFETERIA — MANDU CAFÉ</span>
-                <span>CAFÉ • SABOR • EXPERIÊNCIA</span>
+            <div class="inicio-topo">
+                <span>CAFETERIA • DESDE O PRIMEIRO GOLE</span>
+                <span>01 — 05</span>
             </div>
 
-            <p class="inicio-legenda">
-                um espaço para desacelerar
-            </p>
+            <div class="inicio-conteudo">
 
-            <h1>
-                <span class="linha-um">MANDU</span>
-                <span class="linha-dois">CAFÉ.</span>
-            </h1>
+                <div class="inicio-texto">
+                    <span class="eyebrow">UM CONVITE PARA DESACELERAR</span>
 
-            <p class="inicio-descricao">
-                mais que café<br>
-                um momento seu.
-            </p>
+                    <h1 class="titulo-principal">
+                        <span>O seu</span>
+                        <span>tempo.</span>
+                        <span>O seu <em>café.</em></span>
+                    </h1>
 
-            <a href="#sobre" class="explorar">
-                explorar <span>↘</span>
-            </a>
+                    <p>
+                        Um lugar onde o aroma encontra a calma,
+                        os sabores surpreendem e cada pausa
+                        merece ser aproveitada.
+                    </p>
+
+                    <a href="#cardapio" class="link-seta">
+                        Descubra o Mandu <span>↗</span>
+                    </a>
+                </div>
+
+                <div class="inicio-visual">
+                    <div class="inicio-foto"></div>
+
+                    <div class="selo-cafe">
+                        <span>MANDU</span>
+                        <span>CAFÉ</span>
+                        <small>FEITO PARA APRECIAR</small>
+                    </div>
+
+                    <span class="foto-legenda">BONS MOMENTOS COMEÇAM AQUI.</span>
+                </div>
+
+            </div>
 
             <div class="inicio-rodape">
-                <span>FEITO COM CARINHO.</span>
-                <span>APRECIADO SEM PRESSA.</span>
+                <span>CAFÉ • SABOR • EXPERIÊNCIA</span>
+                <span>FEITO COM CARINHO, APRECIADO SEM PRESSA.</span>
             </div>
 
         </section>
 
+        <!-- SOBRE -->
         <section class="sobre" id="sobre">
 
-            <div class="identificacao">
-                <span>01 / NOSSA ESSÊNCIA</span>
+            <div class="secao-cabecalho">
+                <span>02 / NOSSA ESSÊNCIA</span>
                 <span>MAIS QUE UMA CAFETERIA</span>
             </div>
 
             <div class="sobre-conteudo">
 
-                <span class="pequeno-titulo">
-                    PRAZER, SOMOS O MANDU.
-                </span>
+                <div class="sobre-titulo">
+                    <span class="eyebrow">PRAZER, SOMOS O MANDU.</span>
 
-                <h2>
-                    Um lugar para<br>
-                    <em>sentir o momento.</em>
-                </h2>
+                    <h2>
+                        Pequenas pausas.<br>
+                        <em>Grandes momentos.</em>
+                    </h2>
+                </div>
 
-                <div class="sobre-final">
-
+                <div class="sobre-descricao">
                     <p>
-                        Acreditamos que os melhores momentos
-                        não precisam de pressa. No Mandu, cada
-                        xícara é um convite para fazer uma pausa,
-                        descobrir novos sabores e aproveitar
-                        o que realmente importa.
+                        Acreditamos que os melhores momentos não
+                        precisam de pressa. Cada xícara é um convite
+                        para desacelerar, descobrir novos sabores
+                        e aproveitar o presente.
                     </p>
 
-                    <a href="#experiencia">
-                        conheça nossa essência ↗
+                    <a href="#experiencia" class="link-seta">
+                        Conheça nossa essência <span>↗</span>
                     </a>
+                </div>
 
+            </div>
+
+            <div class="sobre-imagens">
+                <div class="sobre-foto foto-grande"></div>
+                <div class="sobre-foto foto-pequena"></div>
+                <span class="sobre-frase">UM BOM CAFÉ MUDA O RITMO DO DIA.</span>
+            </div>
+
+        </section>
+
+        <!-- CARDÁPIO -->
+        <section class="cardapio" id="cardapio">
+
+            <div class="secao-cabecalho">
+                <span>03 / NOSSO CARDÁPIO</span>
+                <span>ESCOLHAS COM PERSONALIDADE</span>
+            </div>
+
+            <div class="cardapio-painel">
+
+                <div class="painel-topo">
+                    <div>
+                        <span class="eyebrow">UMA EXPERIÊNCIA A CADA GOLE</span>
+                        <h2>Nosso novo <em>cardápio.</em></h2>
+                        <p>Bons sabores. Feitos para você.</p>
+                    </div>
+
+                    <div class="painel-navegacao">
+                        <button class="seta-vitrine" id="prevCard" aria-label="Produto anterior">←</button>
+                        <button class="seta-vitrine proximo" id="nextCard" aria-label="Próximo produto">→</button>
+                    </div>
+                </div>
+
+                <div class="vitrine">
+
+                    <aside class="categorias">
+                        <span class="categoria-titulo">Categorias</span>
+                        <p>Encontre seu próximo favorito.</p>
+
+                        <a href="#cafes" class="categoria-link ativo" data-category="todos">
+                            <span>◉</span> Todos os produtos <span>›</span>
+                        </a>
+
+                        <a href="#cafes" class="categoria-link" data-category="cafe">
+                            <span>◌</span> Cafés especiais <span>›</span>
+                        </a>
+
+                        <a href="#cafes" class="categoria-link" data-category="gelado">
+                            <span>◌</span> Bebidas geladas <span>›</span>
+                        </a>
+
+                        <a href="#cafes" class="categoria-link" data-category="doce">
+                            <span>◌</span> Doces e acompanhamentos <span>›</span>
+                        </a>
+                    </aside>
+
+                    <div class="produtos" id="cafes">
+
+                        <article class="produto" data-category="cafe">
+                            <span class="produto-tipo">INTENSO & CLÁSSICO</span>
+                            <div class="produto-imagem produto-espresso"></div>
+                            <div class="produto-info">
+                                <div>
+                                    <h3>Espresso</h3>
+                                    <p>Intenso, encorpado e marcante.</p>
+                                </div>
+                                <span>01</span>
+                            </div>
+                        </article>
+
+                        <article class="produto" data-category="cafe">
+                            <span class="produto-tipo">SUAVE & CREMOSO</span>
+                            <div class="produto-imagem produto-cappuccino"></div>
+                            <div class="produto-info">
+                                <div>
+                                    <h3>Cappuccino</h3>
+                                    <p>Equilíbrio em cada gole.</p>
+                                </div>
+                                <span>02</span>
+                            </div>
+                        </article>
+
+                        <article class="produto" data-category="gelado">
+                            <span class="produto-tipo">REFRESCANTE</span>
+                            <div class="produto-imagem produto-coldbrew"></div>
+                            <div class="produto-info">
+                                <div>
+                                    <h3>Cold Brew</h3>
+                                    <p>Extração lenta e sabor suave.</p>
+                                </div>
+                                <span>03</span>
+                            </div>
+                        </article>
+
+                        <article class="produto" data-category="doce">
+                            <span class="produto-tipo">DOCE MOMENTO</span>
+                            <div class="produto-imagem produto-doce"></div>
+                            <div class="produto-info">
+                                <div>
+                                    <h3>Confeitaria</h3>
+                                    <p>O acompanhamento perfeito.</p>
+                                </div>
+                                <span>04</span>
+                            </div>
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="vitrine-rodape">
+                    <span>04 PRODUTOS EM DESTAQUE</span>
+                    <span>DESCUBRA NOVOS SABORES.</span>
                 </div>
 
             </div>
 
         </section>
 
+        <!-- GRÃOS DE CAFÉ -->
         <section class="experiencia" id="experiencia">
 
-            <div class="experiencia-imagem"></div>
+            <div class="experiencia-fundo"></div>
+            <div class="experiencia-sombra"></div>
 
-            <div class="experiencia-texto">
-
-                <span>UM RITUAL, NÃO UMA CORRERIA</span>
-
-                <h2>
-                    O aroma do café.<br>
-                    O tempo no seu ritmo.
-                </h2>
-
-                <p>CADA DETALHE TEM SEU TEMPO.</p>
-
-            </div>
-
-        </section>
-
-        <section class="cardapio" id="cardapio">
-
-            <div class="identificacao">
-                <span>02 / NOSSO CARDÁPIO</span>
-                <span>ESCOLHAS COM PERSONALIDADE</span>
-            </div>
-
-            <div class="cardapio-titulo">
+            <div class="experiencia-conteudo">
+                <span class="eyebrow">DA ORIGEM À SUA XÍCARA</span>
 
                 <h2>
-                    Seu próximo<br>
-                    <em>favorito.</em>
+                    Tudo começa<br>
+                    com um <em>grão.</em>
                 </h2>
 
                 <p>
-                    Do clássico ao inesperado, sabores
-                    preparados para transformar uma pausa
-                    em um momento especial.
+                    Aroma, cuidado e personalidade.
+                    Cada detalhe faz parte da experiência
+                    de apreciar um bom café.
                 </p>
 
+                <a href="#manifesto" class="link-claro">
+                    Viva esse momento <span>↗</span>
+                </a>
             </div>
 
-            <div class="cards">
-
-                <article class="card">
-                    <div class="card-imagem cafe"></div>
-
-                    <div class="card-conteudo">
-                        <span>01 — CAFÉS</span>
-
-                        <h3>
-                            Clássicos<br>
-                            que acolhem.
-                        </h3>
-
-                        <p>
-                            Espresso, cappuccino, latte e
-                            outras formas de apreciar um
-                            bom café.
-                        </p>
-                    </div>
-
-                    <span class="seta-card">↗</span>
-                </article>
-
-                <article class="card">
-                    <div class="card-imagem gelados"></div>
-
-                    <div class="card-conteudo">
-                        <span>02 — GELADOS</span>
-
-                        <h3>
-                            Leves, frios<br>
-                            e surpreendentes.
-                        </h3>
-
-                        <p>
-                            Combinações refrescantes para
-                            aproveitar em qualquer momento.
-                        </p>
-                    </div>
-
-                    <span class="seta-card">↗</span>
-                </article>
-
-                <article class="card">
-                    <div class="card-imagem doces"></div>
-
-                    <div class="card-conteudo">
-                        <span>03 — ACOMPANHAMENTOS</span>
-
-                        <h3>
-                            Um carinho<br>
-                            em cada pedaço.
-                        </h3>
-
-                        <p>
-                            Doces e pequenas delícias para
-                            acompanhar sua bebida favorita.
-                        </p>
-                    </div>
-
-                    <span class="seta-card">↗</span>
-                </article>
-
-            </div>
-
-            <p class="observacao">
-                * Cardápio ilustrativo. Consulte a disponibilidade na cafeteria.
-            </p>
-
-        </section>
-
-        <section class="manifesto">
-
-            <span>MANDU CAFÉ — NOSSO JEITO DE SER</span>
-
-            <h2>
-                MENOS PRESSA.<br>
-                <em>MAIS PRESENÇA.</em>
-            </h2>
-
-            <div class="manifesto-rodape">
-                <span>CAFÉ ESPECIAL • BOAS CONVERSAS</span>
-                <span>DESDE O PRIMEIRO GOLE.</span>
+            <div class="experiencia-rodape">
+                <span>SELEÇÃO • PREPARO • EXPERIÊNCIA</span>
+                <span>MANDU CAFÉ — 2026</span>
             </div>
 
         </section>
 
+        <!-- MANIFESTO -->
+        <section class="manifesto" id="manifesto">
+
+            <div class="manifesto-topo">
+                <span>04 / NOSSO MANIFESTO</span>
+                <span>UMA FILOSOFIA EM CADA XÍCARA</span>
+            </div>
+
+            <div class="manifesto-conteudo">
+
+                <span class="manifesto-intro">NO MANDU, A GENTE ACREDITA QUE...</span>
+
+                <h2>
+                    MENOS<br>
+                    <span>PRESSA.</span>
+                    <em>MAIS</em><br>
+                    ESPRESSO<span class="ponto">.</span>
+                </h2>
+
+                <div class="manifesto-final">
+
+                    <div class="manifesto-assinatura">
+                        <span>UM RESPIRO.</span>
+                        <span>UM CAFÉ.</span>
+                        <span>UM MOMENTO SEU.</span>
+                    </div>
+
+                    <p>
+                        Porque a vida acontece nos detalhes.
+                        Na conversa que se estende, no primeiro gole
+                        e no tempo que escolhemos dedicar a nós mesmos.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="manifesto-decoracao">M</div>
+
+        </section>
+
+        <!-- CONTATO -->
         <section class="contato" id="contato">
 
-            <div class="identificacao">
-                <span>03 / VAMOS NOS ENCONTRAR?</span>
+            <div class="secao-cabecalho">
+                <span>05 / VAMOS NOS ENCONTRAR?</span>
                 <span>SUA PAUSA COMEÇA AQUI</span>
             </div>
 
             <div class="contato-conteudo">
 
                 <h2>
-                    Tem sempre<br>
-                    um lugar para <em>você.</em>
+                    Seu próximo<br>
+                    momento <em>favorito.</em>
                 </h2>
 
                 <div class="contato-info">
-
                     <p>
                         Venha conhecer o Mandu Café,
-                        descobrir seu novo pedido favorito
-                        e aproveitar um momento só seu.
+                        descobrir novos sabores e aproveitar
+                        um momento só seu.
                     </p>
 
-                    <a href="https://www.instagram.com/" target="_blank">
-                        acompanhe o Mandu ↗
+                    <a href="https://www.instagram.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="botao-contato">
+                        Acompanhe o Mandu <span>↗</span>
                     </a>
-
                 </div>
 
             </div>
@@ -269,12 +413,13 @@
     <footer>
 
         <a href="#inicio" class="footer-logo">
-            mandu<span>.</span>
+            <img src="imagens/logo-mandu.webp" alt="Mandu Café">
         </a>
 
         <span>CAFÉ COM PRESENÇA.</span>
-
         <span>© 2026 MANDU CAFÉ</span>
+
+        <a href="#inicio" class="voltar-topo">VOLTAR AO TOPO ↑</a>
 
     </footer>
 
